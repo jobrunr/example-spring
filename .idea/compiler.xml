@@ -7,7 +7,7 @@
       <module name="example-spring-webapp" target="17" />
       <module name="examples.main" target="1.8" />
       <module name="examples.test" target="1.8" />
-      <module name="spring-example" target="17" />
+      <module name="spring-example" target="25" />
       <module name="spring-example-core" target="17" />
       <module name="spring-example-processingapp" target="17" />
       <module name="spring-example-webapp" target="17" />

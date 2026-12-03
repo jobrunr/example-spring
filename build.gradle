@@ -7,10 +7,10 @@ javaPlatform {
 }
 
 dependencies {
-    api platform('org.springframework.boot:spring-boot-dependencies:4.0.3')
+    api platform('org.springframework.boot:spring-boot-dependencies:4.2.0')
 
     constraints {
-        api 'org.jobrunr:jobrunr-spring-boot-4-starter:8.5.0'
+        api 'org.jobrunr:jobrunr-spring-boot-4-starter:9.1.0'
     }
 }
 
@@ -23,8 +23,8 @@ configure(subprojects.findAll {it.name != 'platform'}) {
     version = '1.0'
 
     java {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_25
+        targetCompatibility = JavaVersion.VERSION_25
     }
 
     repositories {
